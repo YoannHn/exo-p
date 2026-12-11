@@ -123,3 +123,37 @@ font-family: Arial, sans-serif;
     font-size: 14px;
     line-height: 1.5;
 }
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+        padding: 1rem;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    main {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 15px;
+        padding: 0 10px;
+    }
+    .menu {
+        flex-direction: row;
+        gap: 20px;
+        overflow-x: auto;
+        white-space: nowrap;
+        padding-bottom: 8px;
+        border-bottom: 1px solid #ddd;
+    }
+    .carte img {
+        height: 180px;
+    }
+    .carte img.avatar {
+        height: 45px; 
+    }
+}
